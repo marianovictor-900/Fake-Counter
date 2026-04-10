@@ -1,0 +1,52 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:sans-serif;
+}
+
+body{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:#343F4F;
+}
+
+.wrapper{
+  background:#fff;
+  padding:20px;
+  border-radius:10px;
+  display:flex;
+  align-items:center;
+}
+
+input{
+  display:none;
+}
+
+.minus, .plus{
+  font-size:40px;
+  padding:10px;
+  cursor:pointer;
+}
+
+.display{
+  width:80px;
+  text-align:center;
+  position:relative;
+}
+
+.num{
+  position:absolute;
+  opacity:0;
+  font-size:40px;
+}
+
+/* controle de qual número aparece */
+#n1:checked ~ .display .n1,
+#n2:checked ~ .display .n2,
+#n3:checked ~ .display .n3,
+#n4:checked ~ .display .n4{
+  opacity:1;
+}
